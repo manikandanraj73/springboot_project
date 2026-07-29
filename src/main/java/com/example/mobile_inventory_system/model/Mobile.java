@@ -1,4 +1,4 @@
-package com.example.EhCachePractice.model;
+package com.example.mobile_inventory_system.model;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

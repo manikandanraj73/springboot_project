@@ -1,23 +1,23 @@
-2026-05-26T19:06:58.106+05:30  INFO 23288 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 23288 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
-2026-05-26T19:06:58.115+05:30  INFO 23288 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
-2026-05-26T19:06:59.057+05:30  INFO 23288 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-05-26T19:06:59.137+05:30  INFO 23288 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 66 ms. Found 1 JPA repository interface.
-2026-05-26T19:06:59.804+05:30  INFO 23288 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-05-26T19:06:59.820+05:30  INFO 23288 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-05-26T19:06:59.820+05:30  INFO 23288 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
-2026-05-26T19:06:59.891+05:30  INFO 23288 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1687 ms
-2026-05-26T19:07:00.525+05:30  INFO 23288 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
-2026-05-26T19:07:00.527+05:30  INFO 23288 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
-2026-05-26T19:07:00.634+05:30  INFO 23288 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
-2026-05-26T19:07:00.636+05:30  INFO 23288 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
-2026-05-26T19:07:00.823+05:30  INFO 23288 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-05-26T19:07:00.890+05:30  INFO 23288 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
-2026-05-26T19:07:01.476+05:30  INFO 23288 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-05-26T19:07:01.504+05:30  INFO 23288 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-05-26T19:07:01.893+05:30  INFO 23288 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2213854b
-2026-05-26T19:07:01.895+05:30  INFO 23288 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-05-26T19:07:01.950+05:30  WARN 23288 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-05-26T19:07:01.969+05:30  INFO 23288 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-05-27T10:40:58.625+05:30  INFO 25184 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 25184 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T10:40:58.637+05:30  INFO 25184 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T10:40:59.705+05:30  INFO 25184 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T10:40:59.784+05:30  INFO 25184 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 64 ms. Found 1 JPA repository interface.
+2026-05-27T10:41:00.584+05:30  INFO 25184 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T10:41:00.601+05:30  INFO 25184 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T10:41:00.601+05:30  INFO 25184 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T10:41:00.689+05:30  INFO 25184 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1948 ms
+2026-05-27T10:41:01.470+05:30  INFO 25184 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T10:41:01.472+05:30  INFO 25184 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T10:41:01.611+05:30  INFO 25184 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T10:41:01.615+05:30  INFO 25184 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T10:41:01.863+05:30  INFO 25184 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T10:41:01.944+05:30  INFO 25184 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T10:41:02.630+05:30  INFO 25184 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T10:41:02.662+05:30  INFO 25184 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T10:41:03.082+05:30  INFO 25184 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3f62d56
+2026-05-27T10:41:03.084+05:30  INFO 25184 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T10:41:03.157+05:30  WARN 25184 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T10:41:03.198+05:30  INFO 25184 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -29,43 +29,100 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-05-26T19:07:02.699+05:30  INFO 23288 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-05-26T19:07:02.757+05:30  INFO 23288 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-05-26T19:07:02.856+05:30  INFO 23288 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-05-26T19:07:03.059+05:30  WARN 23288 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-05-26T19:07:03.546+05:30  INFO 23288 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-05-26T19:07:03.555+05:30  INFO 23288 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.236 seconds (process running for 6.876)
-2026-05-26T19:08:13.787+05:30  INFO 23288 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-05-26T19:08:13.788+05:30  INFO 23288 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-05-26T19:08:13.790+05:30  INFO 23288 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
-2026-05-26T19:08:13.923+05:30  INFO 23288 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : call the list of Mobile method
-2026-05-26T19:08:45.369+05:30  INFO 23288 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.E.service.MobileService              : get by id called
-2026-05-26T19:10:40.481+05:30  INFO 23288 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.E.service.MobileService              : call the add method
-2026-05-26T19:10:40.950+05:30  INFO 23288 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.E.service.MobileService              : mobile added
-2026-05-26T19:11:50.343+05:30  INFO 23288 --- [EhCachePractice] [http-nio-8080-exec-9] c.e.E.service.MobileService              : call the add method
-2026-05-26T19:11:55.786+05:30  INFO 23288 --- [EhCachePractice] [http-nio-8080-exec-10] c.e.E.service.MobileService              : call the add method
-2026-05-26T19:12:08.158+05:30  INFO 23288 --- [EhCachePractice] [http-nio-8080-exec-2] c.e.E.service.MobileService              : call the list of Mobile method
-2026-05-26T19:13:08.941+05:30  INFO 23288 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.E.service.MobileService              : get by id called
-2026-05-26T19:14:10.611+05:30  INFO 1916 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 1916 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
-2026-05-26T19:14:10.615+05:30  INFO 1916 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
-2026-05-26T19:14:11.754+05:30  INFO 1916 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-05-26T19:14:11.850+05:30  INFO 1916 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 78 ms. Found 1 JPA repository interface.
-2026-05-26T19:14:12.740+05:30  INFO 1916 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-05-26T19:14:12.769+05:30  INFO 1916 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-05-26T19:14:12.771+05:30  INFO 1916 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
-2026-05-26T19:14:12.869+05:30  INFO 1916 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2163 ms
-2026-05-26T19:14:13.890+05:30  INFO 1916 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
-2026-05-26T19:14:13.895+05:30  INFO 1916 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
-2026-05-26T19:14:14.043+05:30  INFO 1916 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
-2026-05-26T19:14:14.058+05:30  INFO 1916 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
-2026-05-26T19:14:14.302+05:30  INFO 1916 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-05-26T19:14:14.392+05:30  INFO 1916 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
-2026-05-26T19:14:15.302+05:30  INFO 1916 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-05-26T19:14:15.340+05:30  INFO 1916 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-05-26T19:14:15.966+05:30  INFO 1916 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@50f6ecab
-2026-05-26T19:14:15.966+05:30  INFO 1916 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-05-26T19:14:16.057+05:30  WARN 1916 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-05-26T19:14:16.110+05:30  INFO 1916 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-05-27T10:41:03.951+05:30  INFO 25184 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T10:41:04.015+05:30  INFO 25184 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T10:41:04.115+05:30  INFO 25184 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T10:41:04.328+05:30  WARN 25184 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T10:41:04.858+05:30  INFO 25184 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T10:41:04.868+05:30  INFO 25184 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.949 seconds (process running for 7.587)
+2026-05-27T10:41:32.905+05:30  INFO 25184 --- [EhCachePractice] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T10:41:32.905+05:30  INFO 25184 --- [EhCachePractice] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T10:41:32.905+05:30  INFO 25184 --- [EhCachePractice] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-27T10:41:33.063+05:30  WARN 25184 --- [EhCachePractice] [http-nio-8080-exec-2] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T10:41:33.077+05:30 ERROR 25184 --- [EhCachePractice] [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.ClassCastException: class org.ehcache.jsr107.Eh107Cache cannot be cast to class org.springframework.cache.Cache (org.ehcache.jsr107.Eh107Cache and org.springframework.cache.Cache are in unnamed module of loader 'app')] with root cause
+
+java.lang.ClassCastException: class org.ehcache.jsr107.Eh107Cache cannot be cast to class org.springframework.cache.Cache (org.ehcache.jsr107.Eh107Cache and org.springframework.cache.Cache are in unnamed module of loader 'app')
+	at com.example.EhCachePractice.service.MobileService.printCaches(MobileService.java:31) ~[classes/:na]
+	at com.example.EhCachePractice.service.MobileService.mobileList(MobileService.java:53) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359) ~[spring-aop-7.0.7.jar:7.0.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190) ~[spring-aop-7.0.7.jar:7.0.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158) ~[spring-aop-7.0.7.jar:7.0.7]
+	at org.springframework.cache.interceptor.CacheInterceptor.lambda$invoke$0(CacheInterceptor.java:54) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.cache.interceptor.CacheAspectSupport.invokeOperation(CacheAspectSupport.java:426) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.cache.interceptor.CacheAspectSupport.evaluate(CacheAspectSupport.java:591) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.cache.interceptor.CacheAspectSupport.execute(CacheAspectSupport.java:442) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.cache.interceptor.CacheAspectSupport.execute(CacheAspectSupport.java:406) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.cache.interceptor.CacheInterceptor.invoke(CacheInterceptor.java:64) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179) ~[spring-aop-7.0.7.jar:7.0.7]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719) ~[spring-aop-7.0.7.jar:7.0.7]
+	at com.example.EhCachePractice.service.MobileService$$SpringCGLIB$$0.mobileList(<generated>) ~[classes/:na]
+	at com.example.EhCachePractice.controller.MobileController.mobileList(MobileController.java:25) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622) ~[tomcat-embed-core-11.0.21.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.21.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-05-27T10:43:20.283+05:30  INFO 13760 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 13760 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T10:43:20.288+05:30  INFO 13760 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T10:43:21.254+05:30  INFO 13760 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T10:43:21.330+05:30  INFO 13760 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 61 ms. Found 1 JPA repository interface.
+2026-05-27T10:43:21.953+05:30  INFO 13760 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T10:43:21.971+05:30  INFO 13760 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T10:43:21.971+05:30  INFO 13760 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T10:43:22.070+05:30  INFO 13760 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1683 ms
+2026-05-27T10:43:22.672+05:30  INFO 13760 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T10:43:22.674+05:30  INFO 13760 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T10:43:22.777+05:30  INFO 13760 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T10:43:22.780+05:30  INFO 13760 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T10:43:22.938+05:30  INFO 13760 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T10:43:22.985+05:30  INFO 13760 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T10:43:23.522+05:30  INFO 13760 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T10:43:23.552+05:30  INFO 13760 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T10:43:23.924+05:30  INFO 13760 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@556843a5
+2026-05-27T10:43:23.926+05:30  INFO 13760 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T10:43:23.988+05:30  WARN 13760 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T10:43:24.038+05:30  INFO 13760 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -77,16 +134,868 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-05-26T19:14:17.215+05:30  INFO 1916 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-05-26T19:14:17.293+05:30  INFO 1916 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-05-26T19:14:17.465+05:30  INFO 1916 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-05-26T19:14:17.938+05:30  WARN 1916 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-05-26T19:14:18.714+05:30  INFO 1916 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-05-26T19:14:18.725+05:30  INFO 1916 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 8.845 seconds (process running for 9.526)
-2026-05-26T19:14:24.053+05:30  INFO 1916 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-05-26T19:14:24.053+05:30  INFO 1916 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-05-26T19:14:24.056+05:30  INFO 1916 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
-2026-05-26T19:14:24.206+05:30  WARN 1916 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : call the list of Mobile method
-2026-05-26T19:16:59.811+05:30  INFO 1916 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.E.service.MobileService              : mobiles update called
-2026-05-26T19:17:27.971+05:30  WARN 1916 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.E.service.MobileService              : call the list of Mobile method
-2026-05-26T19:18:05.410+05:30  INFO 1916 --- [EhCachePractice] [http-nio-8080-exec-7] c.e.E.service.MobileService              : mobiles update called
+2026-05-27T10:43:24.748+05:30  INFO 13760 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T10:43:24.806+05:30  INFO 13760 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T10:43:24.903+05:30  INFO 13760 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T10:43:25.139+05:30  WARN 13760 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T10:43:25.614+05:30  INFO 13760 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T10:43:25.622+05:30  INFO 13760 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.099 seconds (process running for 6.756)
+2026-05-27T10:43:30.380+05:30  INFO 13760 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T10:43:30.382+05:30  INFO 13760 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T10:43:30.384+05:30  INFO 13760 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-27T10:43:30.532+05:30  WARN 13760 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T10:43:30.548+05:30 ERROR 13760 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.ClassCastException: class org.ehcache.jsr107.Eh107Cache cannot be cast to class org.springframework.cache.Cache (org.ehcache.jsr107.Eh107Cache and org.springframework.cache.Cache are in unnamed module of loader 'app')] with root cause
+
+java.lang.ClassCastException: class org.ehcache.jsr107.Eh107Cache cannot be cast to class org.springframework.cache.Cache (org.ehcache.jsr107.Eh107Cache and org.springframework.cache.Cache are in unnamed module of loader 'app')
+	at com.example.EhCachePractice.service.MobileService.printCaches(MobileService.java:32) ~[classes/:na]
+	at com.example.EhCachePractice.service.MobileService.mobileList(MobileService.java:52) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359) ~[spring-aop-7.0.7.jar:7.0.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190) ~[spring-aop-7.0.7.jar:7.0.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158) ~[spring-aop-7.0.7.jar:7.0.7]
+	at org.springframework.cache.interceptor.CacheInterceptor.lambda$invoke$0(CacheInterceptor.java:54) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.cache.interceptor.CacheAspectSupport.invokeOperation(CacheAspectSupport.java:426) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.cache.interceptor.CacheAspectSupport.evaluate(CacheAspectSupport.java:591) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.cache.interceptor.CacheAspectSupport.execute(CacheAspectSupport.java:442) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.cache.interceptor.CacheAspectSupport.execute(CacheAspectSupport.java:406) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.cache.interceptor.CacheInterceptor.invoke(CacheInterceptor.java:64) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179) ~[spring-aop-7.0.7.jar:7.0.7]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719) ~[spring-aop-7.0.7.jar:7.0.7]
+	at com.example.EhCachePractice.service.MobileService$$SpringCGLIB$$0.mobileList(<generated>) ~[classes/:na]
+	at com.example.EhCachePractice.controller.MobileController.mobileList(MobileController.java:25) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622) ~[tomcat-embed-core-11.0.21.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.21.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-05-27T10:45:56.951+05:30  INFO 2168 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 2168 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T10:45:56.955+05:30  INFO 2168 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T10:45:57.892+05:30  INFO 2168 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T10:45:57.975+05:30  INFO 2168 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 71 ms. Found 1 JPA repository interface.
+2026-05-27T10:45:58.576+05:30  INFO 2168 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T10:45:58.591+05:30  INFO 2168 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T10:45:58.591+05:30  INFO 2168 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T10:45:58.683+05:30  INFO 2168 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1649 ms
+2026-05-27T10:45:59.279+05:30  INFO 2168 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T10:45:59.281+05:30  INFO 2168 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T10:45:59.376+05:30  INFO 2168 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T10:45:59.380+05:30  INFO 2168 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T10:45:59.536+05:30  INFO 2168 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T10:45:59.582+05:30  INFO 2168 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T10:46:00.104+05:30  INFO 2168 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T10:46:00.129+05:30  INFO 2168 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T10:46:00.495+05:30  INFO 2168 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6cb3463b
+2026-05-27T10:46:00.497+05:30  INFO 2168 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T10:46:00.577+05:30  WARN 2168 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T10:46:00.602+05:30  INFO 2168 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T10:46:01.315+05:30  INFO 2168 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T10:46:01.401+05:30  INFO 2168 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T10:46:01.503+05:30  INFO 2168 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T10:46:01.716+05:30  WARN 2168 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T10:46:02.245+05:30  INFO 2168 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T10:46:02.254+05:30  INFO 2168 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.093 seconds (process running for 6.769)
+2026-05-27T10:46:08.585+05:30  INFO 2168 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T10:46:08.585+05:30  INFO 2168 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T10:46:08.588+05:30  INFO 2168 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-27T10:46:08.729+05:30  WARN 2168 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T10:47:35.700+05:30  WARN 2168 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.E.service.MobileService              : call the add method
+2026-05-27T10:47:36.326+05:30  INFO 2168 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.E.service.MobileService              : mobile added
+2026-05-27T10:47:41.801+05:30  WARN 2168 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T11:12:21.832+05:30  INFO 21244 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 21244 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T11:12:21.837+05:30  INFO 21244 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T11:12:22.818+05:30  INFO 21244 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T11:12:22.911+05:30  INFO 21244 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 76 ms. Found 1 JPA repository interface.
+2026-05-27T11:12:23.527+05:30  INFO 21244 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T11:12:23.543+05:30  INFO 21244 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T11:12:23.544+05:30  INFO 21244 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T11:12:23.615+05:30  INFO 21244 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1698 ms
+2026-05-27T11:12:24.242+05:30  INFO 21244 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T11:12:24.244+05:30  INFO 21244 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T11:12:24.353+05:30  INFO 21244 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T11:12:24.356+05:30  INFO 21244 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T11:12:24.513+05:30  INFO 21244 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T11:12:24.561+05:30  INFO 21244 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T11:12:25.108+05:30  INFO 21244 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T11:12:25.136+05:30  INFO 21244 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T11:12:25.509+05:30  INFO 21244 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6cb3463b
+2026-05-27T11:12:25.511+05:30  INFO 21244 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T11:12:25.584+05:30  WARN 21244 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T11:12:25.622+05:30  INFO 21244 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T11:12:26.327+05:30  INFO 21244 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T11:12:26.393+05:30  INFO 21244 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T11:12:26.496+05:30  INFO 21244 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T11:12:26.698+05:30  WARN 21244 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T11:12:27.233+05:30  INFO 21244 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T11:12:27.242+05:30  INFO 21244 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.187 seconds (process running for 6.852)
+2026-05-27T11:12:36.026+05:30  INFO 21244 --- [EhCachePractice] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T11:12:36.028+05:30  INFO 21244 --- [EhCachePractice] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T11:12:36.028+05:30  INFO 21244 --- [EhCachePractice] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-27T11:12:36.176+05:30  WARN 21244 --- [EhCachePractice] [http-nio-8080-exec-2] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T11:13:08.503+05:30  WARN 21244 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : call the add method
+2026-05-27T11:13:09.065+05:30  INFO 21244 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : mobile added
+2026-05-27T11:13:13.325+05:30  WARN 21244 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T11:15:03.658+05:30  INFO 4036 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 4036 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T11:15:03.663+05:30  INFO 4036 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T11:15:04.629+05:30  INFO 4036 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T11:15:04.706+05:30  INFO 4036 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 63 ms. Found 1 JPA repository interface.
+2026-05-27T11:15:05.325+05:30  INFO 4036 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T11:15:05.341+05:30  INFO 4036 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T11:15:05.342+05:30  INFO 4036 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T11:15:05.402+05:30  INFO 4036 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1660 ms
+2026-05-27T11:15:05.987+05:30  INFO 4036 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T11:15:05.989+05:30  INFO 4036 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T11:15:06.079+05:30  INFO 4036 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T11:15:06.081+05:30  INFO 4036 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T11:15:06.217+05:30  INFO 4036 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T11:15:06.267+05:30  INFO 4036 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T11:15:06.795+05:30  INFO 4036 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T11:15:06.821+05:30  INFO 4036 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T11:15:07.194+05:30  INFO 4036 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@50f6ecab
+2026-05-27T11:15:07.195+05:30  INFO 4036 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T11:15:07.257+05:30  WARN 4036 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T11:15:07.277+05:30  INFO 4036 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T11:15:08.017+05:30  INFO 4036 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T11:15:08.068+05:30  INFO 4036 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T11:15:08.163+05:30  INFO 4036 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T11:15:08.394+05:30  WARN 4036 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T11:15:08.909+05:30  INFO 4036 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T11:15:08.917+05:30  INFO 4036 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.05 seconds (process running for 6.733)
+2026-05-27T11:15:16.465+05:30  INFO 4036 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T11:15:16.470+05:30  INFO 4036 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T11:15:16.477+05:30  INFO 4036 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+2026-05-27T11:15:16.646+05:30  WARN 4036 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T11:16:59.862+05:30  INFO 4036 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.E.service.MobileService              : delete method called
+2026-05-27T11:17:10.128+05:30  INFO 4036 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.E.service.MobileService              : delete method called
+2026-05-27T11:17:10.141+05:30  INFO 4036 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.E.service.MobileService              : deleted success
+2026-05-27T11:17:18.213+05:30  WARN 4036 --- [EhCachePractice] [http-nio-8080-exec-7] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T11:17:46.784+05:30  INFO 944 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 944 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T11:17:46.789+05:30  INFO 944 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T11:17:47.696+05:30  INFO 944 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T11:17:47.775+05:30  INFO 944 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 66 ms. Found 1 JPA repository interface.
+2026-05-27T11:17:48.374+05:30  INFO 944 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T11:17:48.389+05:30  INFO 944 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T11:17:48.390+05:30  INFO 944 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T11:17:48.483+05:30  INFO 944 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1613 ms
+2026-05-27T11:17:49.071+05:30  INFO 944 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T11:17:49.073+05:30  INFO 944 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T11:17:49.172+05:30  INFO 944 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T11:17:49.175+05:30  INFO 944 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T11:17:49.328+05:30  INFO 944 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T11:17:49.374+05:30  INFO 944 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T11:17:49.887+05:30  INFO 944 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T11:17:49.914+05:30  INFO 944 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T11:17:50.280+05:30  INFO 944 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@50f6ecab
+2026-05-27T11:17:50.282+05:30  INFO 944 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T11:17:50.337+05:30  WARN 944 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T11:17:50.360+05:30  INFO 944 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T11:17:51.080+05:30  INFO 944 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T11:17:51.133+05:30  INFO 944 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T11:17:51.229+05:30  INFO 944 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T11:17:51.439+05:30  WARN 944 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T11:17:52.032+05:30  INFO 944 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T11:17:52.042+05:30  INFO 944 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.057 seconds (process running for 6.727)
+2026-05-27T11:17:56.266+05:30  INFO 944 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T11:17:56.266+05:30  INFO 944 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T11:17:56.280+05:30  INFO 944 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 14 ms
+2026-05-27T11:17:56.435+05:30  WARN 944 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T11:18:07.811+05:30  INFO 944 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.E.service.MobileService              : delete method called
+2026-05-27T11:18:08.340+05:30  INFO 944 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.E.service.MobileService              : deleted success
+2026-05-27T11:18:19.552+05:30  WARN 944 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T11:20:22.246+05:30  INFO 944 --- [EhCachePractice] [http-nio-8080-exec-7] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:23:57.783+05:30  INFO 13328 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 13328 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T11:23:57.789+05:30  INFO 13328 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T11:23:58.691+05:30  INFO 13328 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T11:23:58.765+05:30  INFO 13328 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 58 ms. Found 1 JPA repository interface.
+2026-05-27T11:23:59.355+05:30  INFO 13328 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T11:23:59.370+05:30  INFO 13328 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T11:23:59.371+05:30  INFO 13328 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T11:23:59.466+05:30  INFO 13328 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1603 ms
+2026-05-27T11:24:00.091+05:30  INFO 13328 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T11:24:00.093+05:30  INFO 13328 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T11:24:00.196+05:30  INFO 13328 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T11:24:00.198+05:30  INFO 13328 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T11:24:00.377+05:30  INFO 13328 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T11:24:00.441+05:30  INFO 13328 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T11:24:01.078+05:30  INFO 13328 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T11:24:01.106+05:30  INFO 13328 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T11:24:01.495+05:30  INFO 13328 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6cb3463b
+2026-05-27T11:24:01.497+05:30  INFO 13328 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T11:24:01.564+05:30  WARN 13328 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T11:24:01.593+05:30  INFO 13328 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T11:24:02.321+05:30  INFO 13328 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T11:24:02.379+05:30  INFO 13328 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T11:24:02.481+05:30  INFO 13328 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T11:24:02.709+05:30  WARN 13328 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T11:24:03.157+05:30  INFO 13328 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T11:24:03.166+05:30  INFO 13328 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.16 seconds (process running for 6.819)
+2026-05-27T11:24:12.191+05:30  INFO 13328 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T11:24:12.191+05:30  INFO 13328 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T11:24:12.196+05:30  INFO 13328 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-27T11:24:12.399+05:30  INFO 13328 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:24:42.991+05:30  INFO 13328 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.E.service.MobileService              : mobiles update called
+2026-05-27T11:25:08.484+05:30  INFO 13328 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:30:16.488+05:30  INFO 12424 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 12424 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T11:30:16.493+05:30  INFO 12424 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T11:30:17.396+05:30  INFO 12424 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T11:30:17.490+05:30  INFO 12424 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 77 ms. Found 1 JPA repository interface.
+2026-05-27T11:30:18.090+05:30  INFO 12424 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T11:30:18.104+05:30  INFO 12424 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T11:30:18.105+05:30  INFO 12424 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T11:30:18.199+05:30  INFO 12424 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1629 ms
+2026-05-27T11:30:18.806+05:30  INFO 12424 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T11:30:18.808+05:30  INFO 12424 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T11:30:18.906+05:30  INFO 12424 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T11:30:18.908+05:30  INFO 12424 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T11:30:19.069+05:30  INFO 12424 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T11:30:19.117+05:30  INFO 12424 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T11:30:19.656+05:30  INFO 12424 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T11:30:19.684+05:30  INFO 12424 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T11:30:20.057+05:30  INFO 12424 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6cb3463b
+2026-05-27T11:30:20.058+05:30  INFO 12424 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T11:30:20.126+05:30  WARN 12424 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T11:30:20.150+05:30  INFO 12424 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T11:30:20.874+05:30  INFO 12424 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T11:30:20.929+05:30  INFO 12424 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T11:30:21.025+05:30  INFO 12424 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T11:30:21.260+05:30  WARN 12424 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T11:30:21.773+05:30  INFO 12424 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T11:30:21.781+05:30  INFO 12424 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.056 seconds (process running for 6.717)
+2026-05-27T11:30:29.344+05:30  INFO 12424 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T11:30:29.344+05:30  INFO 12424 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T11:30:29.349+05:30  INFO 12424 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-27T11:30:29.544+05:30  INFO 12424 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:30:43.777+05:30  WARN 12424 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T11:31:12.017+05:30  INFO 12424 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.E.service.MobileService              : delete method called
+2026-05-27T11:31:12.574+05:30  INFO 12424 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.E.service.MobileService              : deleted success
+2026-05-27T11:31:17.949+05:30  WARN 12424 --- [EhCachePractice] [http-nio-8080-exec-7] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T11:31:28.795+05:30  INFO 12424 --- [EhCachePractice] [http-nio-8080-exec-8] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:32:02.300+05:30  INFO 12424 --- [EhCachePractice] [http-nio-8080-exec-10] c.e.E.service.MobileService              : mobiles update called
+2026-05-27T11:32:11.995+05:30  INFO 12424 --- [EhCachePractice] [http-nio-8080-exec-2] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:32:28.937+05:30  WARN 12424 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T11:37:17.985+05:30  INFO 13496 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 13496 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T11:37:17.990+05:30  INFO 13496 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T11:37:18.984+05:30  INFO 13496 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T11:37:19.073+05:30  INFO 13496 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 72 ms. Found 1 JPA repository interface.
+2026-05-27T11:37:19.799+05:30  INFO 13496 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T11:37:19.819+05:30  INFO 13496 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T11:37:19.819+05:30  INFO 13496 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T11:37:19.922+05:30  INFO 13496 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1841 ms
+2026-05-27T11:37:20.528+05:30  INFO 13496 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T11:37:20.530+05:30  INFO 13496 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T11:37:20.623+05:30  INFO 13496 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T11:37:20.625+05:30  INFO 13496 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T11:37:20.783+05:30  INFO 13496 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T11:37:20.828+05:30  INFO 13496 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T11:37:21.363+05:30  INFO 13496 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T11:37:21.392+05:30  INFO 13496 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T11:37:21.784+05:30  INFO 13496 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4536a09a
+2026-05-27T11:37:21.787+05:30  INFO 13496 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T11:37:21.846+05:30  WARN 13496 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T11:37:21.873+05:30  INFO 13496 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T11:37:22.578+05:30  INFO 13496 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T11:37:22.639+05:30  INFO 13496 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T11:37:22.754+05:30  INFO 13496 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T11:37:23.022+05:30  WARN 13496 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T11:37:23.503+05:30  INFO 13496 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T11:37:23.515+05:30  INFO 13496 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.334 seconds (process running for 6.993)
+2026-05-27T11:37:28.340+05:30  INFO 13496 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T11:37:28.341+05:30  INFO 13496 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T11:37:28.344+05:30  INFO 13496 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-27T11:37:28.492+05:30  WARN 13496 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : call the list of Mobile method
+2026-05-27T11:37:34.765+05:30  INFO 13496 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:37:43.393+05:30  INFO 13496 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:38:07.316+05:30  WARN 13496 --- [EhCachePractice] [http-nio-8080-exec-6] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'PUT' is not supported]
+2026-05-27T11:38:10.652+05:30  WARN 13496 --- [EhCachePractice] [http-nio-8080-exec-7] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'PUT' is not supported]
+2026-05-27T11:38:16.709+05:30  INFO 13496 --- [EhCachePractice] [http-nio-8080-exec-8] c.e.E.service.MobileService              : mobiles update called
+2026-05-27T11:38:21.289+05:30  INFO 13496 --- [EhCachePractice] [http-nio-8080-exec-9] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:38:42.848+05:30  WARN 13496 --- [EhCachePractice] [http-nio-8080-exec-10] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'PUT' is not supported]
+2026-05-27T11:38:48.601+05:30  INFO 13496 --- [EhCachePractice] [http-nio-8080-exec-2] c.e.E.service.MobileService              : mobiles update called
+2026-05-27T11:39:01.753+05:30  INFO 13496 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:41:14.494+05:30  INFO 16668 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 16668 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T11:41:14.499+05:30  INFO 16668 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T11:41:15.530+05:30  INFO 16668 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T11:41:15.623+05:30  INFO 16668 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 76 ms. Found 1 JPA repository interface.
+2026-05-27T11:41:16.337+05:30  INFO 16668 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T11:41:16.373+05:30  INFO 16668 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T11:41:16.374+05:30  INFO 16668 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T11:41:16.444+05:30  INFO 16668 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1862 ms
+2026-05-27T11:41:17.093+05:30  INFO 16668 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T11:41:17.095+05:30  INFO 16668 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T11:41:17.195+05:30  INFO 16668 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T11:41:17.198+05:30  INFO 16668 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T11:41:17.391+05:30  INFO 16668 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T11:41:17.460+05:30  INFO 16668 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T11:41:18.075+05:30  INFO 16668 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T11:41:18.102+05:30  INFO 16668 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T11:41:18.490+05:30  INFO 16668 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6cb3463b
+2026-05-27T11:41:18.493+05:30  INFO 16668 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T11:41:18.548+05:30  WARN 16668 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T11:41:18.566+05:30  INFO 16668 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T11:41:19.285+05:30  INFO 16668 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T11:41:19.344+05:30  INFO 16668 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T11:41:19.448+05:30  INFO 16668 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T11:41:19.681+05:30  WARN 16668 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T11:41:20.211+05:30  INFO 16668 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T11:41:20.220+05:30  INFO 16668 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.442 seconds (process running for 7.168)
+2026-05-27T11:41:24.184+05:30  INFO 16668 --- [EhCachePractice] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T11:41:24.184+05:30  INFO 16668 --- [EhCachePractice] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T11:41:24.190+05:30  INFO 16668 --- [EhCachePractice] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-27T11:41:24.406+05:30  INFO 16668 --- [EhCachePractice] [http-nio-8080-exec-2] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:41:36.562+05:30  INFO 16668 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.E.service.MobileService              : mobiles update called
+2026-05-27T11:41:42.130+05:30  INFO 16668 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:42:04.200+05:30  INFO 16668 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:42:07.065+05:30  INFO 16668 --- [EhCachePractice] [http-nio-8080-exec-7] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:42:09.546+05:30  INFO 16668 --- [EhCachePractice] [http-nio-8080-exec-8] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:42:11.758+05:30  INFO 16668 --- [EhCachePractice] [http-nio-8080-exec-9] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:43:03.993+05:30  INFO 16668 --- [EhCachePractice] [http-nio-8080-exec-10] c.e.E.service.MobileService              : mobiles update called
+2026-05-27T11:43:14.834+05:30  INFO 16668 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:44:51.595+05:30  INFO 19652 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 19652 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T11:44:51.599+05:30  INFO 19652 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T11:44:52.567+05:30  INFO 19652 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T11:44:52.655+05:30  INFO 19652 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 71 ms. Found 1 JPA repository interface.
+2026-05-27T11:44:53.283+05:30  INFO 19652 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T11:44:53.300+05:30  INFO 19652 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T11:44:53.301+05:30  INFO 19652 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T11:44:53.399+05:30  INFO 19652 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1721 ms
+2026-05-27T11:44:54.010+05:30  INFO 19652 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T11:44:54.012+05:30  INFO 19652 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T11:44:54.106+05:30  INFO 19652 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T11:44:54.109+05:30  INFO 19652 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T11:44:54.290+05:30  INFO 19652 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T11:44:54.355+05:30  INFO 19652 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T11:44:54.965+05:30  INFO 19652 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T11:44:54.991+05:30  INFO 19652 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T11:44:55.363+05:30  INFO 19652 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6cb3463b
+2026-05-27T11:44:55.365+05:30  INFO 19652 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T11:44:55.422+05:30  WARN 19652 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T11:44:55.444+05:30  INFO 19652 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T11:44:56.163+05:30  INFO 19652 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T11:44:56.221+05:30  INFO 19652 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T11:44:56.314+05:30  INFO 19652 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T11:44:56.529+05:30  WARN 19652 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T11:44:57.015+05:30  INFO 19652 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T11:44:57.023+05:30  INFO 19652 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.233 seconds (process running for 6.927)
+2026-05-27T11:44:59.747+05:30  INFO 19652 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T11:44:59.747+05:30  INFO 19652 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T11:44:59.751+05:30  INFO 19652 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-27T11:44:59.973+05:30  INFO 19652 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:45:14.743+05:30  INFO 19652 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.E.service.MobileService              : mobiles update called
+2026-05-27T11:45:19.613+05:30  INFO 19652 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.E.service.MobileService              : get by id called
+2026-05-27T11:45:32.306+05:30  INFO 19652 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.E.service.MobileService              : get by id called
+2026-05-27T16:57:27.496+05:30  INFO 7152 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 7152 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T16:57:27.499+05:30  INFO 7152 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T16:57:28.469+05:30  INFO 7152 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T16:57:28.575+05:30  INFO 7152 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 89 ms. Found 1 JPA repository interface.
+2026-05-27T16:57:29.291+05:30  INFO 7152 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T16:57:29.309+05:30  INFO 7152 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T16:57:29.310+05:30  INFO 7152 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T16:57:29.374+05:30  INFO 7152 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1807 ms
+2026-05-27T16:57:46.562+05:30  INFO 18876 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Starting EhCachePracticeApplication using Java 21.0.11 with PID 18876 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T16:57:46.566+05:30  INFO 18876 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T16:57:47.625+05:30  INFO 18876 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T16:57:47.716+05:30  INFO 18876 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 75 ms. Found 1 JPA repository interface.
+2026-05-27T16:57:48.453+05:30  INFO 18876 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T16:57:48.467+05:30  INFO 18876 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T16:57:48.468+05:30  INFO 18876 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T16:57:48.539+05:30  INFO 18876 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1892 ms
+2026-05-27T16:57:49.205+05:30  INFO 18876 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T16:57:49.207+05:30  INFO 18876 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T16:57:49.342+05:30  INFO 18876 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T16:57:49.345+05:30  INFO 18876 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T16:57:49.529+05:30  INFO 18876 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T16:57:49.580+05:30  INFO 18876 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T16:57:50.218+05:30  INFO 18876 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T16:57:50.256+05:30  INFO 18876 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T16:57:50.664+05:30  INFO 18876 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6cb3463b
+2026-05-27T16:57:50.666+05:30  INFO 18876 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T16:57:50.746+05:30  WARN 18876 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T16:57:50.775+05:30  INFO 18876 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T16:57:51.557+05:30  INFO 18876 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T16:57:51.651+05:30  INFO 18876 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T16:57:51.757+05:30  INFO 18876 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T16:57:52.035+05:30  WARN 18876 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T16:57:52.718+05:30  INFO 18876 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T16:57:52.728+05:30  INFO 18876 --- [EhCachePractice] [main] c.e.E.EhCachePracticeApplication         : Started EhCachePracticeApplication in 6.967 seconds (process running for 7.707)
+2026-05-27T17:22:50.104+05:30  INFO 13892 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : Starting Mobile_Inventory_System using Java 21.0.11 with PID 13892 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T17:22:50.110+05:30  INFO 13892 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T17:22:51.199+05:30  INFO 13892 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T17:22:51.276+05:30  INFO 13892 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 1 JPA repository interface.
+2026-05-27T17:22:51.848+05:30  INFO 13892 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T17:22:51.862+05:30  INFO 13892 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T17:22:51.863+05:30  INFO 13892 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T17:22:51.931+05:30  INFO 13892 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1739 ms
+2026-05-27T17:22:52.540+05:30  INFO 13892 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T17:22:52.542+05:30  INFO 13892 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T17:22:52.641+05:30  INFO 13892 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T17:22:52.644+05:30  INFO 13892 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T17:22:52.796+05:30  INFO 13892 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T17:22:52.844+05:30  INFO 13892 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T17:22:53.372+05:30  INFO 13892 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T17:22:53.398+05:30  INFO 13892 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T17:22:53.771+05:30  INFO 13892 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@50f6ecab
+2026-05-27T17:22:53.773+05:30  INFO 13892 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T17:22:53.858+05:30  WARN 13892 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T17:22:53.887+05:30  INFO 13892 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T17:22:54.594+05:30  INFO 13892 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T17:22:54.659+05:30  INFO 13892 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T17:22:54.785+05:30  INFO 13892 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T17:22:55.018+05:30  WARN 13892 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T17:22:55.562+05:30  INFO 13892 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T17:22:55.570+05:30  INFO 13892 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : Started Mobile_Inventory_System in 6.229 seconds (process running for 6.904)
+2026-05-27T17:23:01.916+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T17:23:01.916+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T17:23:01.920+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-05-27T17:23:02.147+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.m.service.MobileService              : get by id called
+2026-05-27T17:23:10.917+05:30  WARN 13892 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.m.service.MobileService              : call the list of Mobile method
+2026-05-27T17:23:31.194+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.m.service.MobileService              : delete method called
+2026-05-27T17:23:31.723+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.m.service.MobileService              : deleted success
+2026-05-27T17:23:34.823+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.m.service.MobileService              : delete method called
+2026-05-27T17:23:40.207+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.m.service.MobileService              : delete method called
+2026-05-27T17:23:43.034+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-7] c.e.m.service.MobileService              : delete method called
+2026-05-27T17:23:46.542+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-8] c.e.m.service.MobileService              : delete method called
+2026-05-27T17:23:46.549+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-8] c.e.m.service.MobileService              : deleted success
+2026-05-27T17:23:50.228+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-9] c.e.m.service.MobileService              : delete method called
+2026-05-27T17:23:55.114+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-10] c.e.m.service.MobileService              : delete method called
+2026-05-27T17:23:55.129+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-10] c.e.m.service.MobileService              : deleted success
+2026-05-27T17:23:58.668+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-2] c.e.m.service.MobileService              : delete method called
+2026-05-27T17:23:58.679+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-2] c.e.m.service.MobileService              : deleted success
+2026-05-27T17:24:06.318+05:30  WARN 13892 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.m.service.MobileService              : call the list of Mobile method
+2026-05-27T17:24:56.072+05:30  WARN 13892 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.m.service.MobileService              : call the add method
+2026-05-27T17:24:56.085+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.m.service.MobileService              : mobile added
+2026-05-27T17:24:59.563+05:30  WARN 13892 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.m.service.MobileService              : call the add method
+2026-05-27T17:25:21.932+05:30  WARN 13892 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.m.service.MobileService              : call the add method
+2026-05-27T17:25:21.940+05:30  INFO 13892 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.m.service.MobileService              : mobile added
+2026-05-27T17:25:27.243+05:30  WARN 13892 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.m.service.MobileService              : call the list of Mobile method
+2026-05-27T17:58:17.366+05:30  INFO 20600 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : Starting Mobile_Inventory_System using Java 21.0.11 with PID 20600 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T17:58:17.373+05:30  INFO 20600 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T17:58:18.329+05:30  INFO 20600 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T17:58:18.406+05:30  INFO 20600 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 63 ms. Found 1 JPA repository interface.
+2026-05-27T17:58:19.059+05:30  INFO 20600 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T17:58:19.078+05:30  INFO 20600 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T17:58:19.078+05:30  INFO 20600 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T17:58:19.151+05:30  INFO 20600 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1696 ms
+2026-05-27T17:58:19.747+05:30  INFO 20600 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T17:58:19.749+05:30  INFO 20600 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T17:58:19.850+05:30  INFO 20600 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T17:58:19.852+05:30  INFO 20600 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T17:58:20.021+05:30  INFO 20600 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T17:58:20.087+05:30  INFO 20600 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T17:58:20.647+05:30  INFO 20600 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T17:58:20.674+05:30  INFO 20600 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T17:58:21.062+05:30  INFO 20600 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6cb3463b
+2026-05-27T17:58:21.065+05:30  INFO 20600 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T17:58:21.157+05:30  WARN 20600 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T17:58:21.188+05:30  INFO 20600 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T17:58:21.892+05:30  INFO 20600 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T17:58:21.960+05:30  INFO 20600 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T17:58:22.064+05:30  INFO 20600 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T17:58:22.315+05:30  WARN 20600 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T17:58:22.749+05:30  INFO 20600 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T17:58:22.757+05:30  INFO 20600 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : Started Mobile_Inventory_System in 6.162 seconds (process running for 6.823)
+2026-05-27T17:58:31.905+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T17:58:31.905+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T17:58:31.909+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-05-27T17:58:32.061+05:30  WARN 20600 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.m.service.MobileService              : call the list of Mobile method
+2026-05-27T17:58:52.090+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.m.service.MobileService              : delete method called
+2026-05-27T17:58:52.648+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.m.service.MobileService              : deleted success
+2026-05-27T17:59:02.792+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.m.service.MobileService              : get by id called
+2026-05-27T17:59:09.895+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.m.service.MobileService              : get by id called
+2026-05-27T17:59:25.555+05:30  WARN 20600 --- [EhCachePractice] [http-nio-8080-exec-6] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'PUT' is not supported]
+2026-05-27T17:59:38.977+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-7] c.e.m.service.MobileService              : mobiles update called
+2026-05-27T17:59:47.035+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-8] c.e.m.service.MobileService              : get by id called
+2026-05-27T18:00:40.503+05:30  WARN 20600 --- [EhCachePractice] [http-nio-8080-exec-2] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'DELETE' is not supported]
+2026-05-27T18:00:47.397+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.m.service.MobileService              : mobiles update called
+2026-05-27T18:00:55.328+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.m.service.MobileService              : get by id called
+2026-05-27T18:01:18.744+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.m.service.MobileService              : mobiles update called
+2026-05-27T18:01:24.694+05:30  INFO 20600 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.m.service.MobileService              : get by id called
+2026-05-27T18:47:19.930+05:30  INFO 3096 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : Starting Mobile_Inventory_System using Java 21.0.11 with PID 3096 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T18:47:19.935+05:30  INFO 3096 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T18:47:20.775+05:30  INFO 3096 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T18:47:20.848+05:30  INFO 3096 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 60 ms. Found 1 JPA repository interface.
+2026-05-27T18:47:21.425+05:30  INFO 3096 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T18:47:21.441+05:30  INFO 3096 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T18:47:21.461+05:30  INFO 3096 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T18:47:21.532+05:30  INFO 3096 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1534 ms
+2026-05-27T18:47:22.078+05:30  WARN 3096 --- [EhCachePractice] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Failed to initialize dependency 'cacheManager' of LoadTimeWeaverAware bean 'entityManagerFactory': Error creating bean with name 'cacheManager' defined in class path resource [org/springframework/boot/cache/autoconfigure/JCacheCacheConfiguration.class]: Unsatisfied dependency expressed through method 'cacheManager' parameter 1: Error creating bean with name 'jCacheCacheManager' defined in class path resource [org/springframework/boot/cache/autoconfigure/JCacheCacheConfiguration.class]: Failed to instantiate [javax.cache.CacheManager]: Factory method 'jCacheCacheManager' threw exception with message: org.ehcache.xml.exceptions.XmlConfigurationException: Cannot confirm XML sub-type correctness. You might be missing client side libraries.
+2026-05-27T18:47:22.083+05:30  INFO 3096 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-05-27T18:47:22.100+05:30  INFO 3096 --- [EhCachePractice] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-05-27T18:47:22.116+05:30 ERROR 3096 --- [EhCachePractice] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Failed to initialize dependency 'cacheManager' of LoadTimeWeaverAware bean 'entityManagerFactory': Error creating bean with name 'cacheManager' defined in class path resource [org/springframework/boot/cache/autoconfigure/JCacheCacheConfiguration.class]: Unsatisfied dependency expressed through method 'cacheManager' parameter 1: Error creating bean with name 'jCacheCacheManager' defined in class path resource [org/springframework/boot/cache/autoconfigure/JCacheCacheConfiguration.class]: Failed to instantiate [javax.cache.CacheManager]: Factory method 'jCacheCacheManager' threw exception with message: org.ehcache.xml.exceptions.XmlConfigurationException: Cannot confirm XML sub-type correctness. You might be missing client side libraries.
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:322) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:977) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.6.jar:4.0.6]
+	at com.example.mobile_inventory_system.Mobile_Inventory_System.main(Mobile_Inventory_System.java:12) ~[classes/:na]
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'cacheManager' defined in class path resource [org/springframework/boot/cache/autoconfigure/JCacheCacheConfiguration.class]: Unsatisfied dependency expressed through method 'cacheManager' parameter 1: Error creating bean with name 'jCacheCacheManager' defined in class path resource [org/springframework/boot/cache/autoconfigure/JCacheCacheConfiguration.class]: Failed to instantiate [javax.cache.CacheManager]: Factory method 'jCacheCacheManager' threw exception with message: org.ehcache.xml.exceptions.XmlConfigurationException: Cannot confirm XML sub-type correctness. You might be missing client side libraries.
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:546) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1362) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1194) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:565) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:309) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 10 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'jCacheCacheManager' defined in class path resource [org/springframework/boot/cache/autoconfigure/JCacheCacheConfiguration.class]: Failed to instantiate [javax.cache.CacheManager]: Factory method 'jCacheCacheManager' threw exception with message: org.ehcache.xml.exceptions.XmlConfigurationException: Cannot confirm XML sub-type correctness. You might be missing client side libraries.
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:657) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:645) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1362) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1194) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:565) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveBean(DefaultListableBeanFactory.java:1225) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1704) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1651) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:912) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 20 common frames omitted
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [javax.cache.CacheManager]: Factory method 'jCacheCacheManager' threw exception with message: org.ehcache.xml.exceptions.XmlConfigurationException: Cannot confirm XML sub-type correctness. You might be missing client side libraries.
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:183) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiateWithFactoryMethod(SimpleInstantiationStrategy.java:72) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:152) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:653) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 34 common frames omitted
+Caused by: javax.cache.CacheException: org.ehcache.xml.exceptions.XmlConfigurationException: Cannot confirm XML sub-type correctness. You might be missing client side libraries.
+	at org.ehcache.jsr107.EhcacheCachingProvider$ConfigSupplier.getConfiguration(EhcacheCachingProvider.java:349) ~[ehcache-3.11.1.jar:3.11.1]
+	at org.ehcache.jsr107.EhcacheCachingProvider.getCacheManager(EhcacheCachingProvider.java:152) ~[ehcache-3.11.1.jar:3.11.1]
+	at org.ehcache.jsr107.EhcacheCachingProvider.getCacheManager(EhcacheCachingProvider.java:86) ~[ehcache-3.11.1.jar:3.11.1]
+	at org.springframework.boot.cache.autoconfigure.JCacheCacheConfiguration.createCacheManager(JCacheCacheConfiguration.java:104) ~[spring-boot-cache-4.0.6.jar:4.0.6]
+	at org.springframework.boot.cache.autoconfigure.JCacheCacheConfiguration.jCacheCacheManager(JCacheCacheConfiguration.java:86) ~[spring-boot-cache-4.0.6.jar:4.0.6]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:155) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 37 common frames omitted
+Caused by: org.ehcache.xml.exceptions.XmlConfigurationException: Cannot confirm XML sub-type correctness. You might be missing client side libraries.
+	at org.ehcache.xml.XmlUtil$FatalErrorHandler.fatalError(XmlUtil.java:223) ~[ehcache-3.11.1.jar:3.11.1]
+	at org.ehcache.xml.XmlUtil$FatalErrorHandler.error(XmlUtil.java:217) ~[ehcache-3.11.1.jar:3.11.1]
+	at java.xml/com.sun.org.apache.xerces.internal.util.ErrorHandlerWrapper.error(ErrorHandlerWrapper.java:138) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLErrorReporter.reportError(XMLErrorReporter.java:396) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLErrorReporter.reportError(XMLErrorReporter.java:327) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLErrorReporter.reportError(XMLErrorReporter.java:284) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.xs.XMLSchemaValidator$XSIErrorReporter.reportError(XMLSchemaValidator.java:512) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.xs.XMLSchemaValidator.reportSchemaError(XMLSchemaValidator.java:3596) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.xs.XMLSchemaValidator.handleStartElement(XMLSchemaValidator.java:1972) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.xs.XMLSchemaValidator.startElement(XMLSchemaValidator.java:830) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.scanStartElement(XMLNSDocumentScannerImpl.java:376) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:2726) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.next(XMLNSDocumentScannerImpl.java:114) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:247) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342) ~[na:na]
+	at java.xml/javax.xml.parsers.DocumentBuilder.parse(DocumentBuilder.java:178) ~[na:na]
+	at org.ehcache.xml.ConfigurationParser.uriToDocument(ConfigurationParser.java:227) ~[ehcache-3.11.1.jar:3.11.1]
+	at org.ehcache.xml.XmlConfiguration.<init>(XmlConfiguration.java:118) ~[ehcache-3.11.1.jar:3.11.1]
+	at org.ehcache.xml.XmlConfiguration.<init>(XmlConfiguration.java:93) ~[ehcache-3.11.1.jar:3.11.1]
+	at org.ehcache.jsr107.EhcacheCachingProvider$ConfigSupplier.getConfiguration(EhcacheCachingProvider.java:346) ~[ehcache-3.11.1.jar:3.11.1]
+	... 44 common frames omitted
+Caused by: org.xml.sax.SAXParseException; systemId: file:/C:/Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml; lineNumber: 10; columnNumber: 17; cvc-complex-type.2.4.a: Invalid content was found starting with element '{"http://www.ehcache.org/v3":expiry}'. One of '{"http://www.ehcache.org/v3":heap-store-settings, "http://www.ehcache.org/v3":disk-store-settings, "http://www.ehcache.org/v3":service-configuration}' is expected.
+	at java.xml/com.sun.org.apache.xerces.internal.util.ErrorHandlerWrapper.createSAXParseException(ErrorHandlerWrapper.java:204) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.util.ErrorHandlerWrapper.error(ErrorHandlerWrapper.java:135) ~[na:na]
+	... 66 common frames omitted
+
+2026-05-27T18:53:41.648+05:30  INFO 20192 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : Starting Mobile_Inventory_System using Java 21.0.11 with PID 20192 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T18:53:41.653+05:30  INFO 20192 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T18:53:42.604+05:30  INFO 20192 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T18:53:42.697+05:30  INFO 20192 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 74 ms. Found 1 JPA repository interface.
+2026-05-27T18:53:43.338+05:30  INFO 20192 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T18:53:43.354+05:30  INFO 20192 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T18:53:43.354+05:30  INFO 20192 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T18:53:43.423+05:30  INFO 20192 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1693 ms
+2026-05-27T18:53:44.071+05:30  INFO 20192 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T18:53:44.073+05:30  INFO 20192 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T18:53:44.169+05:30  INFO 20192 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T18:53:44.171+05:30  INFO 20192 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T18:53:44.340+05:30  INFO 20192 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T18:53:44.409+05:30  INFO 20192 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T18:53:45.025+05:30  INFO 20192 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T18:53:45.054+05:30  INFO 20192 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T18:53:45.455+05:30  INFO 20192 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@74faf450
+2026-05-27T18:53:45.457+05:30  INFO 20192 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T18:53:45.537+05:30  WARN 20192 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T18:53:45.562+05:30  INFO 20192 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T18:53:46.266+05:30  INFO 20192 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T18:53:46.329+05:30  INFO 20192 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T18:53:46.449+05:30  INFO 20192 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T18:53:46.686+05:30  WARN 20192 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T18:53:47.163+05:30  INFO 20192 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T18:53:47.172+05:30  INFO 20192 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : Started Mobile_Inventory_System in 6.334 seconds (process running for 7.058)
+2026-05-27T18:54:07.594+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T18:54:07.594+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T18:54:07.602+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-27T18:54:07.849+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.m.service.MobileService              : get by id called
+2026-05-27T18:54:19.221+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.m.service.MobileService              : mobiles update called
+2026-05-27T18:54:26.088+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.m.service.MobileService              : get by id called
+2026-05-27T18:54:38.302+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.m.service.MobileService              : mobiles update called
+2026-05-27T18:54:44.026+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.m.service.MobileService              : get by id called
+2026-05-27T18:54:54.259+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-7] c.e.m.service.MobileService              : mobiles update called
+2026-05-27T18:55:31.508+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-8] c.e.m.service.MobileService              : get by id called
+2026-05-27T18:55:49.488+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-9] c.e.m.service.MobileService              : mobiles update called
+2026-05-27T18:55:53.906+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-10] c.e.m.service.MobileService              : get by id called
+2026-05-27T18:56:10.651+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-2] c.e.m.service.MobileService              : mobiles update called
+2026-05-27T18:56:35.780+05:30  INFO 20192 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.m.service.MobileService              : get by id called
+2026-05-27T19:22:27.177+05:30  INFO 25588 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : Starting Mobile_Inventory_System using Java 21.0.11 with PID 25588 (C:\Users\admin\Downloads\EhCachePractice\EhCachePractice\target\classes started by admin in C:\Users\admin\Downloads\EhCachePractice\EhCachePractice)
+2026-05-27T19:22:27.182+05:30  INFO 25588 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T19:22:27.889+05:30  INFO 25588 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T19:22:27.964+05:30  INFO 25588 --- [EhCachePractice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 1 JPA repository interface.
+2026-05-27T19:22:28.472+05:30  INFO 25588 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T19:22:28.487+05:30  INFO 25588 --- [EhCachePractice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T19:22:28.487+05:30  INFO 25588 --- [EhCachePractice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T19:22:28.542+05:30  INFO 25588 --- [EhCachePractice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1308 ms
+2026-05-27T19:22:29.137+05:30  INFO 25588 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobiles' created in EhcacheManager.
+2026-05-27T19:22:29.139+05:30  INFO 25588 --- [EhCachePractice] [main] org.ehcache.core.EhcacheManager          : Cache 'mobile' created in EhcacheManager.
+2026-05-27T19:22:29.226+05:30  INFO 25588 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobiles
+2026-05-27T19:22:29.228+05:30  INFO 25588 --- [EhCachePractice] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/EhCachePractice/EhCachePractice/target/classes/ehcache.xml,Cache=mobile
+2026-05-27T19:22:29.372+05:30  INFO 25588 --- [EhCachePractice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T19:22:29.418+05:30  INFO 25588 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T19:22:29.964+05:30  INFO 25588 --- [EhCachePractice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T19:22:29.995+05:30  INFO 25588 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T19:22:30.348+05:30  INFO 25588 --- [EhCachePractice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@74faf450
+2026-05-27T19:22:30.352+05:30  INFO 25588 --- [EhCachePractice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T19:22:30.422+05:30  WARN 25588 --- [EhCachePractice] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T19:22:30.451+05:30  INFO 25588 --- [EhCachePractice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/practice]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.6
+	Default catalog/schema: practice/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T19:22:31.098+05:30  INFO 25588 --- [EhCachePractice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T19:22:31.148+05:30  INFO 25588 --- [EhCachePractice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T19:22:31.240+05:30  INFO 25588 --- [EhCachePractice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27T19:22:31.488+05:30  WARN 25588 --- [EhCachePractice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T19:22:32.062+05:30  INFO 25588 --- [EhCachePractice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T19:22:32.073+05:30  INFO 25588 --- [EhCachePractice] [main] c.e.m.Mobile_Inventory_System            : Started Mobile_Inventory_System in 5.348 seconds (process running for 5.703)
+2026-05-27T19:23:21.741+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T19:23:21.742+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T19:23:21.744+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-27T19:23:21.871+05:30  WARN 25588 --- [EhCachePractice] [http-nio-8080-exec-1] c.e.m.service.MobileService              : call the list of Mobile method
+2026-05-27T19:23:43.634+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.m.service.MobileService              : mobiles update called
+2026-05-27T19:23:54.730+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.m.service.MobileService              : mobiles update called
+2026-05-27T19:24:24.413+05:30  WARN 25588 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.m.service.MobileService              : call the list of Mobile method
+2026-05-27T19:25:41.608+05:30  WARN 25588 --- [EhCachePractice] [http-nio-8080-exec-8] c.e.m.service.MobileService              : call the list of Mobile method
+2026-05-27T19:25:58.627+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-9] c.e.m.service.MobileService              : mobiles update called
+2026-05-27T19:26:05.463+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-10] c.e.m.service.MobileService              : get by id called
+2026-05-27T19:26:10.261+05:30  WARN 25588 --- [EhCachePractice] [http-nio-8080-exec-2] c.e.m.service.MobileService              : call the list of Mobile method
+2026-05-27T19:33:04.433+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.m.service.MobileService              : get by id called
+2026-05-27T19:33:48.628+05:30  WARN 25588 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.m.service.MobileService              : call the list of Mobile method
+2026-05-27T19:36:47.255+05:30  WARN 25588 --- [EhCachePractice] [http-nio-8080-exec-8] c.e.m.service.MobileService              : call the list of Mobile method
+2026-05-27T19:37:38.200+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-10] c.e.m.service.MobileService              : get by id called
+2026-05-27T19:40:08.770+05:30  WARN 25588 --- [EhCachePractice] [http-nio-8080-exec-3] c.e.m.service.MobileService              : call the list of Mobile method
+2026-05-27T19:41:01.088+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.m.service.MobileService              : mobiles update called
+2026-05-27T19:41:34.078+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.m.service.MobileService              : delete method called
+2026-05-27T19:41:34.539+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-6] c.e.m.service.MobileService              : deleted success
+2026-05-27T19:41:46.700+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-7] c.e.m.service.MobileService              : delete method called
+2026-05-27T19:41:53.831+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-8] c.e.m.service.MobileService              : delete method called
+2026-05-27T19:42:22.926+05:30  WARN 25588 --- [EhCachePractice] [http-nio-8080-exec-9] c.e.m.service.MobileService              : call the list of Mobile method
+2026-05-27T19:42:28.816+05:30  WARN 25588 --- [EhCachePractice] [http-nio-8080-exec-10] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'PUT' is not supported]
+2026-05-27T19:42:35.453+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-2] c.e.m.service.MobileService              : get by id called
+2026-05-27T19:43:37.228+05:30  INFO 25588 --- [EhCachePractice] [http-nio-8080-exec-4] c.e.m.service.MobileService              : get by id called
+2026-05-27T19:43:48.045+05:30  WARN 25588 --- [EhCachePractice] [http-nio-8080-exec-5] c.e.m.service.MobileService              : call the list of Mobile method
